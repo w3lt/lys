@@ -170,8 +170,8 @@ codesign --force --sign - --entitlements apps/vmo/vmo.entitlements "$VMO_DIR/vmo
 # Only the binary is replaced: a cloned voice placed next to it as
 # lys-voice.bin stays.
 VOICE_DIR="$LYS_HOME/runtime/voice"
+rm -rf "$VOICE_DIR"
 mkdir -p "$VOICE_DIR"
-rm -f "$VOICE_DIR/voice"
 cp "$VOICE_BUILD_DIR/voice" "$VOICE_DIR/voice"
 
 # Step 8c. Install the email MCP server to $LYS_HOME/runtime/email, where the

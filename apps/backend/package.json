@@ -22,7 +22,7 @@
     "fastify-plugin": "^6.0.1",
     "fastify-type-provider-zod": "^7.0.0",
     "linkedom": "^0.18.15",
-    "openai": "6.49.0",
+    "openai": "7.65.0",
     "pino": "^10.4.0",
     "remark-gfm": "^4.0.1",
     "remark-math": "^6.0.0",
